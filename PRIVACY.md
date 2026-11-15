@@ -1,16 +1,16 @@
-# Privacy Policy — Kopolart Palette
+# Privacy Policy — KopolArt Palette
 
 **Effective date:** 2026-11-08
 **Last updated:** 2026-11-08
 
-Kopolart Palette is a browser extension that extracts the color palette of a
+KopolArt Palette is a browser extension that extracts the color palette of a
 web page. This policy explains exactly what the extension does with data.
 
 ## Summary
 
 - No accounts, no analytics, no advertising, no tracking.
 - Page inspection happens **locally** in your browser.
-- Only hexadecimal color codes are sent to the Kopolart API to look up color
+- Only hexadecimal color codes are sent to the KopolArt API to look up color
   names and color-science metadata.
 - Saved palettes stay on your device in `chrome.storage.local`.
 - Nothing is sold or shared with third parties for marketing.
@@ -22,9 +22,9 @@ web page. This policy explains exactly what the extension does with data.
 When you click **Extract palette**, the extension reads computed styles
 (background colors, text colors, borders, gradients, and SVG fills) from the
 active tab. This processing occurs in your browser. Page content, URLs, and
-DOM data are **not** uploaded to Kopolart or anyone else.
+DOM data are **not** uploaded to KopolArt or anyone else.
 
-### 2. Color lookup requests (Kopolart API)
+### 2. Color lookup requests (KopolArt API)
 
 For each extracted color, the extension sends a request to:
 
@@ -34,10 +34,10 @@ https://kopolart.ir/api/color/{hex}
 
 The request contains only the six-digit hexadecimal code (for example
 `865131`). It does not include your identity, the page URL, the page title, or
-any other browsing data. Kopolart's server returns a Persian name, English
+any other browsing data. KopolArt's server returns a Persian name, English
 name, wavelength, and purity value for that color. Standard server logs at
 kopolart.ir may record technical information such as IP address and request
-time as described in Kopolart's own policies.
+time as described in KopolArt's own policies.
 
 ### 3. Saved palettes (local only)
 
@@ -70,7 +70,7 @@ internal pages (`chrome://`, `edge://`, extension pages, and similar).
 
 ## Data retention
 
-Kopolart does not receive stored palettes or browsing history from this
+KopolArt does not receive stored palettes or browsing history from this
 extension. API requests contain only color codes. Locally saved palettes are
 retained until you delete them or uninstall the extension.
 

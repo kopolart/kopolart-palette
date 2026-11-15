@@ -14,7 +14,7 @@
   <a href="LICENSE-ARTWORKS"><img src="https://img.shields.io/badge/artwork-CC%20BY%204.0-865131?style=flat-square" alt="مجوز آثار هنری: CC BY 4.0" /></a>
   <a href="src/manifest.json"><img src="https://img.shields.io/badge/manifest-v3-535e7b?style=flat-square" alt="Manifest V3" /></a>
   <a href="#پشتیبانی-مرورگرها"><img src="https://img.shields.io/badge/Chrome%20%2F%20Edge-95%2B-b8864e?style=flat-square" alt="کروم و اج ۹۵+" /></a>
-  <a href="https://kopolart.ir"><img src="https://img.shields.io/badge/made%20by-Kopolart-bd2f2f?style=flat-square" alt="ساخته‌شده توسط کپل‌آرت" /></a>
+  <a href="https://kopolart.ir"><img src="https://img.shields.io/badge/made%20by-KopolArt-bd2f2f?style=flat-square" alt="ساخته‌شده توسط کپل‌آرت" /></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> · <strong>فارسی</strong></p>
@@ -103,7 +103,7 @@ flowchart LR
     SCORE --> MERGE["Merge near-identical colors"]
     MERGE --> PICK["Pick two primaries, light, and dark"]
     PICK --> UI
-    UI -->|"hex codes only"| API["Kopolart Color API"]
+    UI -->|"hex codes only"| API["KopolArt Color API"]
     API --> UI
     UI --> WCAG["WCAG contrast"]
     UI --> STORE[("chrome.storage.local")]
@@ -257,9 +257,9 @@ issue عمومی از [SECURITY.md](SECURITY.md) استفاده کنید.
 می‌کنید، متنی مشابه زیر را قرار دهید:
 
 ```text
-"Kopolart Palette" artwork by Kopolart (https://kopolart.ir),
+"KopolArt Palette" artwork by KopolArt (https://kopolart.ir),
 licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
-Color metadata is provided by the Kopolart API (https://kopolart.ir).
+Color metadata is provided by the KopolArt API (https://kopolart.ir).
 ```
 
 اگر آثار هنری را تغییر داده‌اید، این موضوع را مشخص کنید و القا نکنید که

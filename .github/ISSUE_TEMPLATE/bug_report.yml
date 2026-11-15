@@ -1,12 +1,12 @@
 name: Bug report
-description: Report a reproducible problem with Kopolart Palette.
+description: Report a reproducible problem with KopolArt Palette.
 title: "[Bug]: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping improve Kopolart Palette.
+        Thanks for helping improve KopolArt Palette.
         Please search existing issues before submitting, and never include
         passwords, tokens, or private page content.
 

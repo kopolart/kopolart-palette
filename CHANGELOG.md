@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Source code is now licensed under MIT. Artwork and visual assets remain
-  under CC BY 4.0, and Kopolart color metadata remains CC BY 4.0. There are
+  under CC BY 4.0, and KopolArt color metadata remains CC BY 4.0. There are
   no functional changes.
 
 ## [1.1.0] - 2026-11-08
@@ -24,7 +24,7 @@ First public release.
 - Color scoring based on visual area, element semantics (buttons, headings,
   navigation, controls), class and role hints, gradients, and SVG fills.
 - Merging of near-identical colors and distinctness checks for selected roles.
-- Kopolart API enrichment with Persian name, English name, wavelength, and
+- KopolArt API enrichment with Persian name, English name, wavelength, and
   purity for every extracted color.
 - WCAG contrast analysis with ratio and AAA, AA, AA Large, and fail ratings.
 - EyeDropper support for sampling a color directly from the page.

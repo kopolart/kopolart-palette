@@ -105,7 +105,7 @@ for (const script of ["src/popup.js", "src/content.js"]) {
 await requireText("LICENSE", "MIT License", "LICENSE");
 await requireText("LICENSE-ARTWORKS", "Attribution 4.0 International", "artwork license");
 await requireText("src/assets/fonts/OFL.txt", "SIL OPEN FONT LICENSE", "font license");
-await requireText("NOTICE", "Kopolart Color API", "NOTICE");
+await requireText("NOTICE", "KopolArt Color API", "NOTICE");
 
 if (errors.length) {
   console.error("Repository check failed:\n");

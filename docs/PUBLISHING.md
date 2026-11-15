@@ -17,7 +17,7 @@ GitHub/                        <- repository root
 ├── CONTRIBUTING.md
 ├── LICENSE                    MIT (source code)
 ├── LICENSE-ARTWORKS           CC BY 4.0 (icons, banner, screenshots)
-├── NOTICE                     License map, Kopolart API and Vazirmatn attribution
+├── NOTICE                     License map, KopolArt API and Vazirmatn attribution
 ├── PRIVACY.md
 ├── README.md                  English
 ├── README.fa.md               Persian
@@ -39,7 +39,7 @@ They appear in `README.md`, `README.fa.md`, `CONTRIBUTING.md`,
 update those references before publishing. The commands below assume the
 `kopolart-palette` name.
 
-Also confirm the Kopolart links point to the right pages, and verify the
+Also confirm the KopolArt links point to the right pages, and verify the
 support URL and privacy policy URL in `docs/STORE_LISTING.md`.
 
 Optional but recommended: host a stable privacy policy page on
@@ -68,7 +68,7 @@ Or with plain Git:
 cd GitHub
 git init
 git add .
-git commit -m "feat: publish Kopolart Palette v1.1.0"
+git commit -m "feat: publish KopolArt Palette v1.1.0"
 git branch -M main
 git remote add origin https://github.com/kopolart/kopolart-palette.git
 git push -u origin main
@@ -81,7 +81,7 @@ If you use GitHub Desktop, choose **Add existing repository**, select the
 
 In **Settings → General**:
 
-- Description: `Chrome/Edge extension to extract, save, and inspect website color palettes with Kopolart color data and WCAG contrast.`
+- Description: `Chrome/Edge extension to extract, save, and inspect website color palettes with KopolArt color data and WCAG contrast.`
 - Website: `https://kopolart.ir`
 - Social preview: upload `docs/social-preview.png`.
 - Enable Issues. Discussions is optional.
@@ -124,7 +124,7 @@ The release workflow builds the Chrome Web Store archive from `src/` and
 attaches it to a GitHub release. The tag must match the manifest version.
 
 ```bash
-git tag -a v1.1.0 -m "Kopolart Palette v1.1.0"
+git tag -a v1.1.0 -m "KopolArt Palette v1.1.0"
 git push origin v1.1.0
 ```
 

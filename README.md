@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Kopolart Palette — website color palette extension" width="100%" />
+  <img src="docs/banner.png" alt="KopolArt Palette — website color palette extension" width="100%" />
 </p>
 
-<h1 align="center">Kopolart Palette</h1>
+<h1 align="center">KopolArt Palette</h1>
 
 <p align="center">
   <strong>Extract, save, and inspect any website’s color palette.</strong><br />
-  Persian color names, wavelength, and purity from the Kopolart API — plus WCAG contrast — in one popup.
+  Persian color names, wavelength, and purity from the KopolArt API — plus WCAG contrast — in one popup.
 </p>
 
 <p align="center">
@@ -14,17 +14,17 @@
   <a href="LICENSE-ARTWORKS"><img src="https://img.shields.io/badge/artwork-CC%20BY%204.0-865131?style=flat-square" alt="Artwork license: CC BY 4.0" /></a>
   <a href="src/manifest.json"><img src="https://img.shields.io/badge/manifest-v3-535e7b?style=flat-square" alt="Manifest V3" /></a>
   <a href="#browser-support"><img src="https://img.shields.io/badge/Chrome%20%2F%20Edge-95%2B-b8864e?style=flat-square" alt="Chrome and Edge 95+" /></a>
-  <a href="https://kopolart.ir"><img src="https://img.shields.io/badge/made%20by-Kopolart-bd2f2f?style=flat-square" alt="Made by Kopolart" /></a>
+  <a href="https://kopolart.ir"><img src="https://img.shields.io/badge/made%20by-KopolArt-bd2f2f?style=flat-square" alt="Made by KopolArt" /></a>
 </p>
 
 <p align="center"><strong>English</strong> · <a href="README.fa.md">فارسی</a></p>
 
 ---
 
-Kopolart Palette is a Chrome/Edge extension that reads the computed styles of a
+KopolArt Palette is a Chrome/Edge extension that reads the computed styles of a
 page and distills them into four useful colors: two primaries, a light
 background, and a dark text tone. Each color is enriched with Persian and
-English names, dominant wavelength, and purity from the Kopolart API, then
+English names, dominant wavelength, and purity from the KopolArt API, then
 checked against WCAG contrast rules.
 
 It is designed for designers, front-end developers, and accessibility
@@ -33,7 +33,7 @@ reviewers who want an accurate palette without opening DevTools.
 ## Screenshot
 
 <p align="center">
-  <img src="docs/screenshots/popup-main.png" alt="Kopolart Palette popup showing an extracted palette, contrast result, and saved palettes" width="420" />
+  <img src="docs/screenshots/popup-main.png" alt="KopolArt Palette popup showing an extracted palette, contrast result, and saved palettes" width="420" />
 </p>
 
 ## Features
@@ -43,7 +43,7 @@ reviewers who want an accurate palette without opening DevTools.
   fills instead of counting raw occurrences.
 - **Useful palette roles** — returns two distinct primary colors, a light
   surface color, and a dark text color, with near-duplicates merged.
-- **Kopolart color intelligence** — adds Persian name, English name, wavelength,
+- **KopolArt color intelligence** — adds Persian name, English name, wavelength,
   and purity for every color.
 - **WCAG contrast check** — shows the text/background ratio with AAA, AA,
   AA Large, or fail ratings.
@@ -55,7 +55,7 @@ reviewers who want an accurate palette without opening DevTools.
   hex, and load, copy, or delete them later.
 - **Persian-first interface** — RTL layout with the Vazirmatn typeface.
 - **Privacy by design** — no accounts, analytics, or tracking; page inspection
-  happens locally and only hex codes are sent to the Kopolart API.
+  happens locally and only hex codes are sent to the KopolArt API.
 
 ## Install
 
@@ -66,7 +66,7 @@ reviewers who want an accurate palette without opening DevTools.
 3. Open `chrome://extensions` (Chrome) or `edge://extensions` (Edge).
 4. Enable **Developer mode**.
 5. Choose **Load unpacked** and select the extracted folder.
-6. Pin Kopolart Palette from the extensions menu.
+6. Pin KopolArt Palette from the extensions menu.
 
 ### From source
 
@@ -81,7 +81,7 @@ There is no build step and there are no runtime dependencies.
 ## Usage
 
 1. Open any regular `http(s)` website.
-2. Click the Kopolart Palette icon and choose **استخراج پالت رنگ**
+2. Click the KopolArt Palette icon and choose **استخراج پالت رنگ**
    (Extract palette).
 3. Review the four color cards. Use **کپی رنگ** to copy a color.
 4. Use **قطره‌چکان** (EyeDropper) to sample a color directly from the page.
@@ -103,7 +103,7 @@ flowchart LR
     SCORE --> MERGE["Merge near-identical colors"]
     MERGE --> PICK["Pick two primaries, light, and dark"]
     PICK --> UI
-    UI -->|"hex codes only"| API["Kopolart Color API"]
+    UI -->|"hex codes only"| API["KopolArt Color API"]
     API --> UI
     UI --> WCAG["WCAG contrast"]
     UI --> STORE[("chrome.storage.local")]
@@ -244,7 +244,7 @@ Issues and pull requests are welcome. Please read
 
 ## License and attribution
 
-Kopolart Palette uses a split license:
+KopolArt Palette uses a split license:
 
 - **Source code — [MIT](LICENSE).** Use, modify, and redistribute the code,
   including commercially, as long as the copyright and permission notice are
@@ -252,36 +252,36 @@ Kopolart Palette uses a split license:
 - **Artwork and visual assets — [CC BY 4.0](LICENSE-ARTWORKS).** The extension
   icons, banner, screenshots, and social preview may be reused with
   attribution.
-- **Kopolart color metadata — CC BY 4.0.** Persian/English names, wavelength,
-  and purity returned by the Kopolart API require attribution when
+- **KopolArt color metadata — CC BY 4.0.** Persian/English names, wavelength,
+  and purity returned by the KopolArt API require attribution when
   redistributed.
 
 **Attribution for artwork and color data.** When you share the artwork, a
-modified version, or a product that substantially uses the Kopolart color
+modified version, or a product that substantially uses the KopolArt color
 metadata, include wording similar to:
 
 ```text
-"Kopolart Palette" artwork by Kopolart (https://kopolart.ir),
+"KopolArt Palette" artwork by KopolArt (https://kopolart.ir),
 licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
-Color metadata is provided by the Kopolart API (https://kopolart.ir).
+Color metadata is provided by the KopolArt API (https://kopolart.ir).
 ```
 
-If you modified the artwork, say so. Do not imply that Kopolart endorses your
+If you modified the artwork, say so. Do not imply that KopolArt endorses your
 use. The MIT License does not require attribution beyond keeping the copyright
 and permission notice with copies of the code.
 
-- **Kopolart API** — color names, wavelength, and purity data come from
+- **KopolArt API** — color names, wavelength, and purity data come from
   `https://kopolart.ir/api/color/{hex}` and require the attribution above when
   redistributed. See [NOTICE](NOTICE).
 - **Vazirmatn** — Copyright 2015 The Vazirmatn Project Authors, licensed under
   the SIL Open Font License 1.1. The full text is in
   [`src/assets/fonts/OFL.txt`](src/assets/fonts/OFL.txt).
-- **Trademarks** — neither license grants rights to the Kopolart name or logo.
+- **Trademarks** — neither license grants rights to the KopolArt name or logo.
 
-Kopolart Palette is not affiliated with the websites you scan. Color names and
+KopolArt Palette is not affiliated with the websites you scan. Color names and
 measurements are provided for design assistance, not as scientific
 measurements.
 
 ---
 
-<p align="center">Made with care by <a href="https://kopolart.ir">Kopolart</a>.</p>
+<p align="center">Made with care by <a href="https://kopolart.ir">KopolArt</a>.</p>

@@ -1,6 +1,6 @@
-# Contributing to Kopolart Palette
+# Contributing to KopolArt Palette
 
-Thanks for taking the time to improve Kopolart Palette. This project is a
+Thanks for taking the time to improve KopolArt Palette. This project is a
 small, dependency-free browser extension, so contributions stay focused and
 easy to review.
 
@@ -62,7 +62,7 @@ Load the extension:
 - Do not broaden permissions. `activeTab` and on-demand injection are
   intentional.
 - Do not send page content, URLs, titles, or identifiers to external services.
-  Only hexadecimal color codes may be sent to the Kopolart API.
+  Only hexadecimal color codes may be sent to the KopolArt API.
 
 ## Manual test checklist
 

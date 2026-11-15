@@ -13,7 +13,7 @@ URL is publicly accessible before submitting; if you host the policy on
 
 | Field | Value |
 | --- | --- |
-| Extension name | Kopolart Palette |
+| Extension name | KopolArt Palette |
 | Persian name in description | پالت رنگ کپل‌آرت |
 | Short description | استخراج هوشمند پالت رنگ هر وب‌سایت با نام فارسی، طول موج، خلوص و بررسی کنتراست WCAG. |
 | Category | Developer Tools |
@@ -24,7 +24,7 @@ URL is publicly accessible before submitting; if you host the policy on
 | Version | 1.1.0 |
 
 The public store name comes from `name` in `src/manifest.json`, which is
-`Kopolart Palette`. If you prefer a Persian store name, change the manifest
+`KopolArt Palette`. If you prefer a Persian store name, change the manifest
 name before tagging the release and update this table to match. The version
 must also match `package.json` and the release tag.
 
@@ -74,12 +74,12 @@ must also match `package.json` and the release tag.
 | `activeTab` | دسترسی موقت به تب فعال، فقط پس از کلیک کاربر، برای استخراج رنگ‌های همان صفحه. | Temporary access to the active tab after the user clicks the extension, used only to read the colors of that page. |
 | `scripting` | تزریق اسکریپت اسکن رنگ در تب فعال پس از اقدام کاربر. | Injects the color-scanning script into the active tab after an explicit user action. |
 | `storage` | ذخیره محلی پالت‌های ذخیره‌شده؛ هیچ داده‌ای به سرور ارسال نمی‌شود. | Stores saved palettes locally in the browser; no saved data is transmitted. |
-| Host permission `https://kopolart.ir/*` | دریافت نام فارسی و انگلیسی، طول موج و خلوص رنگ از API کپل‌آرت. | Calls the Kopolart API to look up color names, wavelength, and purity for extracted hex codes. |
+| Host permission `https://kopolart.ir/*` | دریافت نام فارسی و انگلیسی، طول موج و خلوص رنگ از API کپل‌آرت. | Calls the KopolArt API to look up color names, wavelength, and purity for extracted hex codes. |
 
 ## Single purpose statement
 
 ```text
-Extract the color palette of the active web page, enrich it with Kopolart color
+Extract the color palette of the active web page, enrich it with KopolArt color
 metadata, and help the user inspect, save, and export those colors.
 ```
 
